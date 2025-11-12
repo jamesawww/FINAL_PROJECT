@@ -1,0 +1,129 @@
+body {
+  background-color: #ffffff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.logo {
+  height: 40px;
+  margin-right: 20px;
+}
+
+.navbar {
+  background-color: #5be6ff;
+  padding: 10px;
+  border-bottom: 3px solid #00b3b3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.navbar a:hover {
+  background-color: #00c8ff;
+  transform: scale(1.1);
+}
+
+.welcome-bg {
+  background: url("assets/background.png") no-repeat center center fixed;
+  background-size: cover;
+}
+
+.container {
+  border: 3px solid #5be6ff;
+  border-radius: 12px;
+  padding: 40px;
+  text-align: center;
+  width: 60%;
+  margin: 40px auto;
+  background-color: #f9f9f9;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+ul {
+  text-align: left;
+  display: inline-block;
+  margin-left: 0;
+  padding-left: 20px;
+}
+
+ol {
+  text-align: left;
+  display: inline-block;
+  margin-left: 0;
+  padding-left: 20px;
+}
+
+.team {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.member {
+  background-color: #e0faff;
+  border: 2px solid #5be6ff;
+  border-radius: 12px;
+  padding: 20px;
+  width: 220px;
+  text-align: center;
+  transition: transform 0.3s;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.member:hover {
+  transform: scale(1.05);
+}
+
+.member img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.member h3 {
+  margin: 5px 0;
+  color: #000000;
+}
+
+.member a {
+  color: #3c889d;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.member a:hover {
+  color: #0077aa;
+  text-decoration: underline;
+}
+
+.button {
+  background-color: #00c8ff;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+  display: inline-block;
+  margin: 5px;
+}
+
+.button:hover {
+  background-color: #0099cc;
+  transform: scale(1.1);
+}
